@@ -76,7 +76,7 @@ registerStudentPack({
       "speaker": "Town Guide",
       "lines": [
         " Find the key and reach the gold exit before time expires.",
-        "Move with WASD/arrows. Space jumps.",
+        "Move with WASD are the arow keys . Space jumps.",
         "The threat chases when it sees you. Cover blocks its view.",
         "Q flashes a nearby threat, stunning it briefly. The flash must recharge.",
         "Stand fully inside a green refuge and hold H to hide. Release H to move.",
