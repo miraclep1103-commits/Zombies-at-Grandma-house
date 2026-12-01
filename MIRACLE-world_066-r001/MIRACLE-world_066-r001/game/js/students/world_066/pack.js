@@ -33,8 +33,8 @@ registerStudentPack({
         "id": "coach",
         "name": "Mechanic",
         "dialogueKey": "mission",
-        "tileX": 6,
-        "tileY": 7
+        "tileX": 3,
+        "tileY": 2
       },
       {
         "type": "portal",
