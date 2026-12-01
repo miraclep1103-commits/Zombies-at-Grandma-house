@@ -41,8 +41,8 @@ registerStudentPack({
         "id": "mission",
         "name": "Museum Escape",
         "levelId": "world_066_level",
-        "tileX": 14,
-        "tileY": 4,
+        "tileX": 8,
+        "tileY": 5,
         "width": 48,
         "height": 48
       },
@@ -76,7 +76,7 @@ registerStudentPack({
       "speaker": "Town Guide",
       "lines": [
         " Find the key and reach the gold exit before time expires.",
-        "Move with WASD are the arow keys . Space jumps.",
+        "Move with WASD/ are the arrow/keys . Space jumps.",
         "The threat chases when it sees you. Cover blocks its view.",
         "Q flashes a nearby threat, stunning it briefly. The flash must recharge.",
         "Stand fully inside a green refuge and hold H to hide. Release H to move.",
