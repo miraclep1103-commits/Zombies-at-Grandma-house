@@ -49,7 +49,7 @@ registerStudentPack({
       {
         "type": "savePoint",
         "id": "save",
-        "name": "Save",
+        "name": "Save progress",
         "tileX": 12,
         "tileY": 8
       },
